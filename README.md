@@ -15,11 +15,7 @@ BReFT applies a **post-hoc K-FAC Laplace Approximation** directly on the low-ran
 
 ## Files
 
--   `reft_laplace_given.py`: The main implementation of BReFT, including:
-    -   JIT-compiled Givens rotation kernels (Numba).
-    -   Memory-efficient custom Autograd for sequential rotations.
-    -   Analytic Riemannian Hessian corrections.
-    -   Low-Rank Woodbury inversion for exact posterior estimation.
+-   `reft_laplace.py`: The main implementation of BReFT, including:
 -   `benchmark/`: Contains scripts for running commonsense reasoning benchmarks (ARC, BoolQ, OBQA, Winogrande).
 
 ## Requirements
