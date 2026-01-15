@@ -1,0 +1,9 @@
+torch>=2.0.0
+transformers
+datasets
+accelerate
+pyreft
+numba
+numpy
+tqdm
+scipy
